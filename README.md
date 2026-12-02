@@ -2,6 +2,10 @@
 
 Landing de una bebida energética ficticia. Prioridad móvil (390×844), estética cromada y neón, animaciones con GSAP y una sección de producto que se puede girar sin depender de hover ni de sensores.
 
+## Demo
+
+- **Sitio en vivo:** https://auralandingweb.netlify.app
+
 ## Capturas
 
 | Hero (desktop) | Producto | Fórmula |
